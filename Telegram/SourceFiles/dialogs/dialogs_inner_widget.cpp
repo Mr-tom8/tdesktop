@@ -3328,7 +3328,7 @@ void InnerWidget::contextMenuEvent(QContextMenuEvent *e) {
 	const auto fromMouse = e->reason() == QContextMenuEvent::Mouse;
 
 	if (fromMouse) {
-		if (QGuiApplication::keyboardModifiers() & Qt::AltModifier) {
+		if (e->modifiers() & Qt::AltModifier) {
 			return;
 		}
 		selectByMouse(e->globalPos());
